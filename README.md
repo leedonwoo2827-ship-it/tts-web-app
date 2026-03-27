@@ -35,20 +35,7 @@ cd ..
 
 ### 2️⃣ 실행
 
-**방법 1: 자동 실행 (권장)**
-
-Windows:
-```bash
-start.bat
-```
-
-Mac/Linux:
-```bash
-chmod +x start.sh
-./start.sh
-```
-
-**방법 2: 수동 실행**
+**방법 1: 터미널 2개로 실행 (정석)**
 
 터미널 1 - Python API 서버:
 ```bash
@@ -59,6 +46,19 @@ python api_server.py
 ```bash
 cd tts-web
 npm run dev:next
+```
+
+**방법 2: 자동 실행 스크립트 (초보자용)**
+
+Windows:
+```bash
+start.bat
+```
+
+Mac/Linux:
+```bash
+chmod +x start.sh
+./start.sh
 ```
 
 ### 3️⃣ 사용
