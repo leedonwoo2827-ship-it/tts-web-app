@@ -2,7 +2,21 @@
   "permissions": {
     "allow": [
       "Bash(git init)",
-      "Bash(git add .)"
+      "Bash(git add .)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: STT and Translation tool using Gemini API\n\n- Add stt.py for speech-to-text conversion\n- Add translate.py for English to Korean translation\n- Add batch files (.bat) for Windows\n- Add shell scripts (.sh) for Mac/Linux\n- Add setup and run scripts with drag-and-drop support\n- Add comprehensive README with usage examples\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(gh repo create gemini-stt-translator --public --source=. --description \"Speech-to-text and English-to-Korean translation tool using Google Gemini API\" --push)",
+      "Bash(git remote add origin https://github.com/leedonwoo2827-ship-it/gemini-stt-translator.git)",
+      "Bash(git branch -M main)",
+      "Bash(git push -u origin main)",
+      "Bash(git remote set-url origin https://github.com/leedonwoo2827-ship-it/gemini-stt-translator.git)",
+      "Bash(cat \"g:/00_work/260326-notebooklm-tts/requirements.txt\")",
+      "Bash(python tts.py South_Korea_Dismantles_The_Factory_School_Model_transcript_ko.txt)",
+      "Bash(pip install edge-tts)",
+      "Bash(pip install pyttsx3 pywin32)",
+      "Bash(python tts.py --list-voices)",
+      "Bash(pip install gradio)",
+      "Bash(npx create-next-app@latest tts-web --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npm install)"
     ],
     "deny": [],
     "ask": []
